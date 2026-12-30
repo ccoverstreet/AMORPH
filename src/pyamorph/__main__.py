@@ -1,3 +1,9 @@
 from .showresults import amorph_postprocess
+from .init_project import init_project_main
 
-amorph_postprocess()
+def main(): 
+    amorph_postprocess()
+
+if __name__ == "__main__":
+    main()
+

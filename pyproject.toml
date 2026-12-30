@@ -1,6 +1,17 @@
-[build-system]
-requires = [
-	"setuptools>=42",
-	"wheel"
-]
-build-backend = "setuptools.build_meta"
+[project]
+name = "pyamorph"
+version = "0.2.0"
+description = "The Python post processing component of the AMORPH software developed by Brendon J. Brewer and Michael Rowe."
+readme = "README.md"
+authors = [{ name = "Cale Overstreet", email = "cale.overstreet@gmail.com" }]
+license = "AGPL-3.0-or-later"
+requires-python = ">=3.6"
+dependencies = ["numpy"]
+
+[project.urls]
+Homepage = "https://github.com/ccoverstreet/AMORPH"
+"Bug Tracker" = "https://github.com/ccoverstreet/AMORPH/issues"
+
+[project.scripts]
+AMORPH-postprocess = "pyamorph.__main__:main"
+AMORPH-init = "pyamorph.__main__:init_project_main"
