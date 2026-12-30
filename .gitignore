@@ -1,4 +1,4 @@
-src/levels.txt
+erc/levels.txt
 src/main
 src/*.o
 src/*.swp
@@ -24,3 +24,4 @@ doc/ms.log
 doc/ms.pdf
 doc/references.bib
 doc/figures
+result
