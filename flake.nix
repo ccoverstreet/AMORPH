@@ -82,12 +82,19 @@
               pyyaml
             ];
 
+            meta.mainProgram = "AMORPH-postprocess";
+
           };
         };
 
       in
       apps
       // {
+        install = pkgs.symlinkJoin {
+          name = "AMORPH-all-components";
+
+          paths = builtins.attrValues apps;
+        };
         default = apps.AMORPH;
       }
     ) inputs.nixpkgs.legacyPackages;
