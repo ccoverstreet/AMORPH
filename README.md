@@ -118,3 +118,12 @@ Using the source code
 =====================
 If you don't want to use `AMORPH.exe` and would rather compile AMORPH
 yourself, you'll need the dependencies yaml-cpp, boost, and DNest4.
+
+## Nix Usage
+
+- Just run AMORPH
+    - `nix run "git+https://github.com/ccoverstreet/AMORPH?submodules=1"`
+- Install AMORPH, AMORPH-init, and AMORPH-postprocess to nix profile
+    - `nix profile add "git+https://github.com/ccoverstreet/AMORPH?submodules=1"`
+
+
